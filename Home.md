@@ -66,4 +66,47 @@ Case 3: Which of the following statement are valid
       import java.util.*; -  ture
       import java.utoil.A;
           
-Case 4:
+Case 4: Consider the code class MyRemoteObject extends java.rmi.UnicasteRemoteObject {   }
+    in the above program the code compiles fine even though we are not using import statement because we used fully qualifiedName.
+    👍  whenever we are using fully qualified name its not required to use import statement 
+        whenever we are using import statement its not required to use fully qualified name
+
+Case 5:  import java.util.*;
+         import java.sql.*;
+
+           Date d = new Date();
+      above statement leads to compile time error saying reference to date is ambiguous
+
+
+Case 6: 
+     Order of preference is give in the below order 
+             * Explicit class import 
+             * Classes present in current working directory 
+            * implicit class import
+
+        * while resolving class names compiler will always gives the precedence to above order
+
+
+Case 7: When ever we are importing the package all the packages and interfaces are available to the imported class 
+    
+      Ex: to use the Pattern class below import statement are valid 
+  
+                             * import java.util.regex.Patter; 
+                             * import java.util.regex.*;
+
+Case 8: Which of the following 2 packages are not required to import  
+        java.lang package and default package(current working directory) 
+
+
+Case 9: Import statement is totally compiletime issue if no of import increase the compiletime will be increased automatically but there is no effect on execution
+
+
+ 
+ 
+
+
+
+# Static Imports
+
+
+         
