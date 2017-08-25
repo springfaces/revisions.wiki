@@ -53,13 +53,17 @@ case 1:
 
             * Best suitable if you are not aware of the classes in an API
 
-Case 2: ### Difference between #inlcude and import statement
+Case 2: Difference between #inlcude and import statement
 
    * In c language all the specified header files will be loaded at the time of include statement only irrespective of whether we are using those headrfiles or not. Hence this is static
    * But in case of java language import statement no .class file will be loaded at the time of import statement, in the 
       next line of code when ever we are using a class at that time only corresponding .class file will be loaded. This 
      type of loading is called dynamic loading or bad on demand or load on fly or lazy loading.
 
-Case 3:
-
+Case 3: Which of the following statement are valid 
+      import java.util; 
+      import java.util.AL.*;
+      import java.util.*; -  ture
+      import java.utoil.A;
           
+Case 4:
