@@ -103,10 +103,65 @@ Case 9: Import statement is totally compiletime issue if no of import increase t
 
  
  
-
-
-
 # Static Imports
 
+ * This concept was introduced in 1.5 version 
+ * According to Sun static import improves the code readability but according to world wide it decreases code 
+   readability 
+ * Usually we can access static members by using class name, but whenever we are using static import  it is not required 
+   to use the classname and we can access static members directly 
+    
+        class Test {
+          public static void main(String [] args) {
+             System.out.println("tes");
+          }
+        }
+
+      with static import it looks like below
+ 
+       import static java.io.PrintStream.out;
+
+         class Test {
+            public static void main(String [] args) {
+                out.println("test");
+            }
+         }
+
+### Explains below about System.out.println();
+
+           static String name = "xyz";
+           Test.name.length();
+
+
+         class System {  static PrintStream out; }
+
+           System.out.println(); 
+Note: Two classes contains a variable or method with same name is very common hence ambiguity is also very common in static import 
+
+Ex: while resolving static members compiler will always gives the precedence in the following order
+      1. current class static members
+      2. explicit static import 
+      3. implicit static import 
+
+import static java.lang.Integer.MAX_VALUE;
+import static java.long.Byte.MAX_VALUE;
+
+class StaticTest {
+	static int MAX_VALUE = 8;
+		public static void main(String []args) {
+			System.out.println(MAX_VALUE);
+		}
+}
 
          
+If we are commenting variable then the precedence will shift to Integer class 
+If comment variable and integer import the precedence will go to byte import 
+
+
+Drawback Strictly speaking usage of class Name to access static variables and method improves readability of the code hence it is not recommended to use static imports
+
+### Normal import vs Static import 
+
+ we can use normal import to import classes  and interface of a package whenever we are using general import it is not required to use fully qualified name  and we can use the shortcut names directly 
+
+We can use static import to import static variables and static method of a class when ever we using  static import then it is not required to class name to access directly 
